@@ -1,0 +1,57 @@
+[
+ {
+  "role": "Principal",
+  "name": "Dr. G. V. K. Murthy",
+  "dept": "Administration"
+ },
+ {
+  "role": "Dean, Academics",
+  "name": "Dr. C. V. Subbarao",
+  "dept": "Administration"
+ },
+ {
+  "role": "Dean, R&D",
+  "name": "Dr. D. Anil Kumar",
+  "dept": "Administration"
+ },
+ {
+  "role": "Dean, ICSR",
+  "name": "Dr. G. Mallikarjunachari",
+  "dept": "Administration"
+ },
+ {
+  "role": "HOD",
+  "name": "Dr. S. Giribabu",
+  "dept": "CSE (Computer Science and Engineering)"
+ },
+ {
+  "role": "HOD",
+  "name": "Dr. B. Srikanth",
+  "dept": "CSE (IoT & CSBT)"
+ },
+ {
+  "role": "HOD",
+  "name": "Dr. M. Appa Rao",
+  "dept": "ECE (Electronics and Communication)"
+ },
+ {
+  "role": "HOD",
+  "name": "Dr. Ch. Jagadeeswara Reddy",
+  "dept": "EEE (Electrical and Electronics)"
+ },
+ {
+  "role": "HOD",
+  "name": "Dr. G. Kondaiah",
+  "dept": "Mechanical Engineering"
+ },
+ {
+  "role": "HOD",
+  "name": "Dr. G. Ganesh Naidu",
+  "dept": "Civil Engineering"
+ },
+ {
+  "role": "HOD",
+  "name": "Dr. T. Mary Jones",
+  "dept": "MBA"
+ }
+]

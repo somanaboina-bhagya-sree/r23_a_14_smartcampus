@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Main Academic Block (CSE & IT)",
+    "lat": 15.43035,
+    "lng": 80.0433,
+    "info": "CSE, CSIT, IT, AI & DS, AI & ML departments and classrooms"
+  },
+  {
+    "name": "ECE & EEE Block",
+    "lat": 15.43075,
+    "lng": 80.04275,
+    "info": "Electronics and Electrical labs and classrooms"
+  },
+  {
+    "name": "Mechanical & Civil Block + Workshops",
+    "lat": 15.42985,
+    "lng": 80.0437,
+    "info": "MECH and Civil departments, drawing halls, workshops"
+  },
+  {
+    "name": "Central Library",
+    "lat": 15.43055,
+    "lng": 80.04385,
+    "info": "Reference books, digital library, reading hall"
+  },
+  {
+    "name": "AICTE IDEA Lab",
+    "lat": 15.42975,
+    "lng": 80.0429,
+    "info": "Innovation and design lab — prototypes and research projects"
+  },
+  {
+    "name": "Boys Hostel (PACE)",
+    "lat": 15.4312,
+    "lng": 80.0443,
+    "info": "On-campus hostel with mess"
+  },
+  {
+    "name": "Girls Hostel (PACE)",
+    "lat": 15.4294,
+    "lng": 80.0446,
+    "info": "On-campus hostel with mess"
+  },
+  {
+    "name": "Cafeteria / Food Court",
+    "lat": 15.43005,
+    "lng": 80.04245,
+    "info": "Canteen, snack counter, juice corner"
+  },
+  {
+    "name": "Sports Ground & Courts",
+    "lat": 15.4288,
+    "lng": 80.0448,
+    "info": "Cricket ground, volleyball / basketball courts, indoor games"
+  },
+  {
+    "name": "Main Gate, Security & Car Parking",
+    "lat": 15.4287,
+    "lng": 80.0424,
+    "info": "NH-5 entrance, security desk and visitor car parking"
+  },
+  {
+    "name": "Auditorium / Seminar Halls",
+    "lat": 15.4309,
+    "lng": 80.0434,
+    "info": "Events, placements and seminars"
+  },
+  {
+    "name": "MBA Block",
+    "lat": 15.43045,
+    "lng": 80.0422,
+    "info": "MBA department and seminar hall"
+  }
+]
